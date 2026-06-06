@@ -1,0 +1,28 @@
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\bin\Debug\net8.0\CaptureCore.DATA.deps.json
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\bin\Debug\net8.0\CaptureCore.DATA.runtimeconfig.json
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\bin\Debug\net8.0\CaptureCore.DATA.dll
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\bin\Debug\net8.0\CaptureCore.DATA.pdb
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.csproj.AssemblyReference.cache
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.AssemblyInfoInputs.cache
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.AssemblyInfo.cs
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.csproj.CoreCompileInputs.cache
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.dll
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\refint\CaptureCore.DATA.dll
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.pdb
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.genruntimeconfig.cache
+C:\Users\krish\Desktop\Photography Api\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\ref\CaptureCore.DATA.dll
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\bin\Debug\net8.0\CaptureCore.DATA.deps.json
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\bin\Debug\net8.0\CaptureCore.DATA.runtimeconfig.json
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\bin\Debug\net8.0\CaptureCore.DATA.dll
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\bin\Debug\net8.0\CaptureCore.DATA.pdb
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.csproj.AssemblyReference.cache
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.AssemblyInfoInputs.cache
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.AssemblyInfo.cs
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.csproj.CoreCompileInputs.cache
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.dll
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\refint\CaptureCore.DATA.dll
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.pdb
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\CaptureCore.DATA.genruntimeconfig.cache
+C:\Users\krish\Downloads\CaptureCope\CaptureCope\CaptureCore.DATA\obj\Debug\net8.0\ref\CaptureCore.DATA.dll

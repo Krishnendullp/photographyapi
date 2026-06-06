@@ -1,0 +1,250 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{573142A6-464F-49D4-9841-BEF53B11A9F3}|CaptureCope.API\\CaptureCore.API.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecope.api\\controllers\\gallery\\gallerycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{573142A6-464F-49D4-9841-BEF53B11A9F3}|CaptureCope.API\\CaptureCore.API.csproj|solutionrelative:capturecope.api\\controllers\\gallery\\gallerycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.repo\\repository\\galleryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|solutionrelative:capturecore.repo\\repository\\galleryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.repo\\interface\\igalleryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|solutionrelative:capturecore.repo\\interface\\igalleryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.repo\\viewmodel\\galleryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|solutionrelative:capturecore.repo\\viewmodel\\galleryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24D4AD1C-FD43-4EBF-A2B7-E7CEC5BF1EAC}|CaptureCore.DATA\\CaptureCore.DATA.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.data\\entities\\gallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24D4AD1C-FD43-4EBF-A2B7-E7CEC5BF1EAC}|CaptureCore.DATA\\CaptureCore.DATA.csproj|solutionrelative:capturecore.data\\entities\\gallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24D4AD1C-FD43-4EBF-A2B7-E7CEC5BF1EAC}|CaptureCore.DATA\\CaptureCore.DATA.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.data\\helper\\commnmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24D4AD1C-FD43-4EBF-A2B7-E7CEC5BF1EAC}|CaptureCore.DATA\\CaptureCore.DATA.csproj|solutionrelative:capturecore.data\\helper\\commnmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{573142A6-464F-49D4-9841-BEF53B11A9F3}|CaptureCope.API\\CaptureCore.API.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecope.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{573142A6-464F-49D4-9841-BEF53B11A9F3}|CaptureCope.API\\CaptureCore.API.csproj|solutionrelative:capturecope.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24D4AD1C-FD43-4EBF-A2B7-E7CEC5BF1EAC}|CaptureCore.DATA\\CaptureCore.DATA.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.data\\context\\capturedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24D4AD1C-FD43-4EBF-A2B7-E7CEC5BF1EAC}|CaptureCore.DATA\\CaptureCore.DATA.csproj|solutionrelative:capturecore.data\\context\\capturedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.repo\\viewmodel\\categoriesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|solutionrelative:capturecore.repo\\viewmodel\\categoriesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.repo\\listviewmodel\\gallerylistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|solutionrelative:capturecore.repo\\listviewmodel\\gallerylistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{573142A6-464F-49D4-9841-BEF53B11A9F3}|CaptureCope.API\\CaptureCore.API.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecope.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{573142A6-464F-49D4-9841-BEF53B11A9F3}|CaptureCope.API\\CaptureCore.API.csproj|solutionrelative:capturecope.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24D4AD1C-FD43-4EBF-A2B7-E7CEC5BF1EAC}|CaptureCore.DATA\\CaptureCore.DATA.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24D4AD1C-FD43-4EBF-A2B7-E7CEC5BF1EAC}|CaptureCore.DATA\\CaptureCore.DATA.csproj|solutionrelative:capturecore.data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.repo\\repository\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|solutionrelative:capturecore.repo\\repository\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|c:\\users\\krish\\downloads\\capturecope\\capturecope\\capturecore.repo\\interface\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9F00BE-BF3C-4E11-AC13-8705ACD934ED}|CaptureCore.REPO\\CaptureCore.REPO.csproj|solutionrelative:capturecore.repo\\interface\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Gallery.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.DATA\\Entities\\Gallery.cs",
+              "RelativeDocumentMoniker": "CaptureCore.DATA\\Entities\\Gallery.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.DATA\\Entities\\Gallery.cs",
+              "RelativeToolTip": "CaptureCore.DATA\\Entities\\Gallery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T19:42:24.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CaptureDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.DATA\\Context\\CaptureDbContext.cs",
+              "RelativeDocumentMoniker": "CaptureCore.DATA\\Context\\CaptureDbContext.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.DATA\\Context\\CaptureDbContext.cs",
+              "RelativeToolTip": "CaptureCore.DATA\\Context\\CaptureDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T17:58:36.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GalleryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\ViewModel\\GalleryViewModel.cs",
+              "RelativeDocumentMoniker": "CaptureCore.REPO\\ViewModel\\GalleryViewModel.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\ViewModel\\GalleryViewModel.cs",
+              "RelativeToolTip": "CaptureCore.REPO\\ViewModel\\GalleryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T17:57:58.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GalleryController.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCope.API\\Controllers\\Gallery\\GalleryController.cs",
+              "RelativeDocumentMoniker": "CaptureCope.API\\Controllers\\Gallery\\GalleryController.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCope.API\\Controllers\\Gallery\\GalleryController.cs",
+              "RelativeToolTip": "CaptureCope.API\\Controllers\\Gallery\\GalleryController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwDIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T04:51:40.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GalleryService.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\Repository\\GalleryService.cs",
+              "RelativeDocumentMoniker": "CaptureCore.REPO\\Repository\\GalleryService.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\Repository\\GalleryService.cs*",
+              "RelativeToolTip": "CaptureCore.REPO\\Repository\\GalleryService.cs*",
+              "ViewState": "AgIAADwAAAAAAAAAAADwv1IAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T04:06:30.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IGalleryService.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\Interface\\IGalleryService.cs",
+              "RelativeDocumentMoniker": "CaptureCore.REPO\\Interface\\IGalleryService.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\Interface\\IGalleryService.cs",
+              "RelativeToolTip": "CaptureCore.REPO\\Interface\\IGalleryService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAywA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T03:58:14.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CommnModel.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.DATA\\Helper\\CommnModel.cs",
+              "RelativeDocumentMoniker": "CaptureCore.DATA\\Helper\\CommnModel.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.DATA\\Helper\\CommnModel.cs",
+              "RelativeToolTip": "CaptureCore.DATA\\Helper\\CommnModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:51:19.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCope.API\\Program.cs",
+              "RelativeDocumentMoniker": "CaptureCope.API\\Program.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCope.API\\Program.cs",
+              "RelativeToolTip": "CaptureCope.API\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T21:06:47.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoriesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\ViewModel\\CategoriesViewModel.cs",
+              "RelativeDocumentMoniker": "CaptureCore.REPO\\ViewModel\\CategoriesViewModel.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\ViewModel\\CategoriesViewModel.cs",
+              "RelativeToolTip": "CaptureCore.REPO\\ViewModel\\CategoriesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T14:26:07.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GalleryListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\ListViewModel\\GalleryListViewModel.cs",
+              "RelativeDocumentMoniker": "CaptureCore.REPO\\ListViewModel\\GalleryListViewModel.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\ListViewModel\\GalleryListViewModel.cs",
+              "RelativeToolTip": "CaptureCore.REPO\\ListViewModel\\GalleryListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T14:25:55.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.DATA\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "CaptureCore.DATA\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.DATA\\Entities\\User.cs",
+              "RelativeToolTip": "CaptureCore.DATA\\Entities\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:10:53.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCope.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CaptureCope.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCope.API\\appsettings.json",
+              "RelativeToolTip": "CaptureCope.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-19T17:59:05.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ILoginService.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\Interface\\ILoginService.cs",
+              "RelativeDocumentMoniker": "CaptureCore.REPO\\Interface\\ILoginService.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\Interface\\ILoginService.cs",
+              "RelativeToolTip": "CaptureCore.REPO\\Interface\\ILoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:18:10.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\Repository\\LoginService.cs",
+              "RelativeDocumentMoniker": "CaptureCore.REPO\\Repository\\LoginService.cs",
+              "ToolTip": "C:\\Users\\krish\\Downloads\\CaptureCope\\CaptureCope\\CaptureCore.REPO\\Repository\\LoginService.cs",
+              "RelativeToolTip": "CaptureCore.REPO\\Repository\\LoginService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwC8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T12:51:34.764Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
